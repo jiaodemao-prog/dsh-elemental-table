@@ -1,0 +1,48 @@
+{
+  "name": "dsh-elemental-table",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Elemental model table for the DSH composer: pick a model and its reasoning effort on the periodic table.",
+  "license": "MIT",
+  "author": "jiaodemao-prog <jiaodemao@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jiaodemao-prog/dsh-elemental-table.git"
+  },
+  "homepage": "https://github.com/jiaodemao-prog/dsh-elemental-table#readme",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "assets"
+  ],
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "prepack": "node tools/build.mjs",
+    "test": "node tools/smoke.cjs"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

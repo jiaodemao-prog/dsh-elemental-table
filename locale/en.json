@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Elemental table",
+    "description": "Adds an Elemental table entry to the left sidebar: 16 models placed on the periodic table by capability, with hybrid orbitals as reasoning levels.",
+    "detail": "docs/DETAIL.md"
+  }
+}

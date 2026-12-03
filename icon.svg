@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="Elemental table">
+  <title>Elemental table</title>
+  <g fill="#4D6BFE">
+    <rect x="2.6" y="3.4" width="6" height="5" rx="1.7" opacity="0.95"/>
+    <rect x="9.8" y="3.4" width="6" height="5" rx="1.7" opacity="0.62"/>
+    <rect x="17" y="3.4" width="4.4" height="5" rx="1.7" opacity="0.34"/>
+    <rect x="2.6" y="9.6" width="6" height="5" rx="1.7" opacity="0.62"/>
+    <rect x="9.8" y="9.6" width="6" height="5" rx="1.7" opacity="0.95"/>
+    <rect x="2.6" y="15.8" width="6" height="5" rx="1.7" opacity="0.34"/>
+    <rect x="9.8" y="15.8" width="6" height="5" rx="1.7" opacity="0.62"/>
+  </g>
+</svg>

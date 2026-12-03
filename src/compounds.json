@@ -1,0 +1,96 @@
+[
+  { "sym": "H", "hyb": "sp", "name": "氢气", "formula": "H₂", "form": "气体", "color": "无色", "hex": "#FFFFFF", "source": "PubChem", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+  { "sym": "H", "hyb": "sp3", "name": "甲烷", "formula": "CH₄", "form": "气体", "color": "无色", "hex": "#FFFFFF", "source": "PubChem", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+
+  { "sym": "B", "hyb": "sp2", "name": "三氟化硼", "formula": "BF₃", "form": "气体", "color": "无色", "hex": "#FFFFFF", "source": "PubChem", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+  { "sym": "B", "hyb": "sp3", "name": "硼氢化钠", "formula": "NaBH₄", "form": "晶体", "color": "白色", "hex": "#FFFFFF", "source": "CRC Handbook", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+
+  { "sym": "C", "hyb": "sp", "name": "乙炔", "formula": "C₂H₂", "form": "气体", "color": "无色", "hex": "#FFFFFF", "source": "PubChem", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+  { "sym": "C", "hyb": "sp2", "name": "石墨", "formula": "C", "form": "晶体", "color": "黑色带金属光泽", "hex": "#2E2F31", "source": "CRC Handbook", "conditions": "天然鳞片石墨", "verifiedAt": "2026-12-03" },
+  { "sym": "C", "hyb": "sp2", "name": "苯", "formula": "C₆H₆", "form": "液体", "color": "无色", "hex": "#FFFFFF", "source": "PubChem", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+  { "sym": "C", "hyb": "sp3", "name": "金刚石", "formula": "C", "form": "晶体", "color": "无色透明", "hex": "#FFFFFF", "source": "CRC Handbook", "conditions": "宝石级单晶", "verifiedAt": "2026-12-03" },
+  { "sym": "C", "hyb": "sp3", "name": "甲烷", "formula": "CH₄", "form": "气体", "color": "无色", "hex": "#FFFFFF", "source": "PubChem", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+
+  { "sym": "N", "hyb": "sp", "name": "氮气", "formula": "N₂", "form": "气体", "color": "无色", "hex": "#FFFFFF", "source": "PubChem", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+  { "sym": "N", "hyb": "sp2", "name": "吡啶", "formula": "C₅H₅N", "form": "液体", "color": "无色", "hex": "#FFFFFF", "source": "PubChem", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+  { "sym": "N", "hyb": "sp3", "name": "氨", "formula": "NH₃", "form": "气体", "color": "无色", "hex": "#FFFFFF", "source": "PubChem", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+
+  { "sym": "O", "hyb": "sp", "name": "氧气", "formula": "O₂", "form": "气体", "color": "无色", "hex": "#FFFFFF", "source": "PubChem", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+  { "sym": "O", "hyb": "sp2", "name": "臭氧", "formula": "O₃", "form": "气体", "color": "淡蓝色", "hex": "#BFDCEC", "source": "Wikipedia", "conditions": "低温或高浓度", "verifiedAt": "2026-12-03" },
+  { "sym": "O", "hyb": "sp3", "name": "水", "formula": "H₂O", "form": "液体", "color": "无色", "hex": "#FFFFFF", "source": "PubChem", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+  { "sym": "O", "hyb": "sp3", "name": "过氧化氢", "formula": "H₂O₂", "form": "液体", "color": "无色", "hex": "#FFFFFF", "source": "PubChem", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+
+  { "sym": "F", "hyb": "sp", "name": "氟气", "formula": "F₂", "form": "气体", "color": "淡黄色", "hex": "#E9E57A", "source": "PubChem", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+
+  { "sym": "Al", "hyb": "sp2", "name": "三氯化铝", "formula": "AlCl₃", "form": "晶体", "color": "白色", "hex": "#FFFFFF", "source": "CRC Handbook", "conditions": "无水晶体", "verifiedAt": "2026-12-03" },
+  { "sym": "Al", "hyb": "sp3", "name": "刚玉", "formula": "Al₂O₃", "form": "晶体", "color": "无色", "hex": "#FFFFFF", "source": "CRC Handbook", "conditions": "合成刚玉", "verifiedAt": "2026-12-03" },
+  { "sym": "Al", "hyb": "sp3", "name": "红宝石", "formula": "Al₂O₃:Cr", "form": "晶体", "color": "红色", "hex": "#9B1B30", "source": "Wikipedia", "conditions": "Cr 掺杂刚玉", "verifiedAt": "2026-12-03" },
+  { "sym": "Al", "hyb": "sp3d", "name": "明矾", "formula": "KAl(SO₄)₂·12H₂O", "form": "晶体", "color": "无色", "hex": "#FFFFFF", "source": "CRC Handbook", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+
+  { "sym": "Si", "hyb": "sp3", "name": "石英", "formula": "SiO₂", "form": "晶体", "color": "无色", "hex": "#FFFFFF", "source": "CRC Handbook", "conditions": "α-石英", "verifiedAt": "2026-12-03" },
+  { "sym": "Si", "hyb": "sp3", "name": "单质硅", "formula": "Si", "form": "固体", "color": "灰色带金属光泽", "hex": "#70767C", "source": "CRC Handbook", "conditions": "多晶块体", "verifiedAt": "2026-12-03" },
+  { "sym": "Si", "hyb": "sp3d2", "name": "六氟硅酸钾", "formula": "K₂SiF₆", "form": "晶体", "color": "白色", "hex": "#FFFFFF", "source": "CRC Handbook", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+
+  { "sym": "P", "hyb": "sp3", "name": "白磷", "formula": "P₄", "form": "固体", "color": "白色至淡黄蜡状", "hex": "#F2ECC9", "source": "CRC Handbook", "conditions": "常温，避光", "verifiedAt": "2026-12-03" },
+  { "sym": "P", "hyb": "sp3", "name": "红磷", "formula": "P", "form": "固体", "color": "红紫色", "hex": "#9A3A2E", "source": "CRC Handbook", "conditions": "无定形粉末", "verifiedAt": "2026-12-03" },
+  { "sym": "P", "hyb": "sp3d", "name": "五氯化磷", "formula": "PCl₅", "form": "晶体", "color": "白色至淡黄", "hex": "#F4EFDD", "source": "CRC Handbook", "conditions": "无水晶体", "verifiedAt": "2026-12-03" },
+  { "sym": "P", "hyb": "sp3d2", "name": "六氟磷酸钾", "formula": "KPF₆", "form": "晶体", "color": "白色", "hex": "#FFFFFF", "source": "CRC Handbook", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+
+  { "sym": "S", "hyb": "sp3", "name": "斜方硫", "formula": "S₈", "form": "晶体", "color": "亮黄色", "hex": "#EDCB1C", "source": "CRC Handbook", "conditions": "α-硫，常温", "verifiedAt": "2026-12-03" },
+  { "sym": "S", "hyb": "sp3d", "name": "四氟化硫", "formula": "SF₄", "form": "气体", "color": "无色", "hex": "#FFFFFF", "source": "PubChem", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+  { "sym": "S", "hyb": "sp3d2", "name": "六氟化硫", "formula": "SF₆", "form": "气体", "color": "无色", "hex": "#FFFFFF", "source": "PubChem", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+
+  { "sym": "Cl", "hyb": "sp3", "name": "氯气", "formula": "Cl₂", "form": "气体", "color": "黄绿色", "hex": "#C2D437", "source": "PubChem", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+  { "sym": "Cl", "hyb": "sp3d", "name": "三氟化氯", "formula": "ClF₃", "form": "气体", "color": "无色", "hex": "#FFFFFF", "source": "PubChem", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+  { "sym": "Cl", "hyb": "sp3d2", "name": "五氟化氯", "formula": "ClF₅", "form": "气体", "color": "无色", "hex": "#FFFFFF", "source": "PubChem", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+
+  { "sym": "Ca", "hyb": "sp", "name": "钙", "formula": "Ca", "form": "金属", "color": "银白色", "hex": "#C9C7BF", "source": "CRC Handbook", "conditions": "新切面", "verifiedAt": "2026-12-03" },
+  { "sym": "Ca", "hyb": "sp2", "name": "氧化钙", "formula": "CaO", "form": "固体", "color": "白色", "hex": "#FFFFFF", "source": "CRC Handbook", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+
+  { "sym": "Ga", "hyb": "sp2", "name": "三氯化镓", "formula": "GaCl₃", "form": "晶体", "color": "白色", "hex": "#FFFFFF", "source": "CRC Handbook", "conditions": "无水晶体", "verifiedAt": "2026-12-03" },
+  { "sym": "Ga", "hyb": "sp3", "name": "砷化镓", "formula": "GaAs", "form": "晶体", "color": "深灰色", "hex": "#4A4E54", "source": "CRC Handbook", "conditions": "单晶抛光面", "verifiedAt": "2026-12-03" },
+  { "sym": "Ga", "hyb": "sp3d", "name": "镓", "formula": "Ga", "form": "金属", "color": "银白色", "hex": "#B9BDC4", "source": "CRC Handbook", "conditions": "液态或固态", "verifiedAt": "2026-12-03" },
+
+  { "sym": "Ge", "hyb": "sp3", "name": "锗", "formula": "Ge", "form": "固体", "color": "灰白色带金属光泽", "hex": "#8A8F94", "source": "CRC Handbook", "conditions": "块体", "verifiedAt": "2026-12-03" },
+  { "sym": "Ge", "hyb": "sp3d2", "name": "二氧化锗", "formula": "GeO₂", "form": "固体", "color": "白色", "hex": "#FFFFFF", "source": "CRC Handbook", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+
+  { "sym": "Li", "hyb": "sp", "name": "锂", "formula": "Li", "form": "金属", "color": "银白色", "hex": "#C4C4BC", "source": "CRC Handbook", "conditions": "新切面", "verifiedAt": "2026-12-03" },
+  { "sym": "Be", "hyb": "sp", "name": "铍", "formula": "Be", "form": "金属", "color": "钢灰色", "hex": "#B8B8B2", "source": "CRC Handbook", "conditions": "块体", "verifiedAt": "2026-12-03" },
+  { "sym": "Be", "hyb": "sp2", "name": "氧化铍", "formula": "BeO", "form": "固体", "color": "白色", "hex": "#FFFFFF", "source": "CRC Handbook", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+  { "sym": "Na", "hyb": "sp", "name": "钠", "formula": "Na", "form": "金属", "color": "银白色", "hex": "#C6C6BE", "source": "CRC Handbook", "conditions": "新切面", "verifiedAt": "2026-12-03" },
+  { "sym": "Mg", "hyb": "sp", "name": "镁", "formula": "Mg", "form": "金属", "color": "银白色", "hex": "#C9C9C1", "source": "CRC Handbook", "conditions": "新切面", "verifiedAt": "2026-12-03" },
+  { "sym": "Mg", "hyb": "sp2", "name": "氧化镁", "formula": "MgO", "form": "固体", "color": "白色", "hex": "#FFFFFF", "source": "CRC Handbook", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+  { "sym": "K", "hyb": "sp", "name": "钾", "formula": "K", "form": "金属", "color": "银白色", "hex": "#C4C4BC", "source": "CRC Handbook", "conditions": "新切面", "verifiedAt": "2026-12-03" },
+  { "sym": "Sr", "hyb": "sp", "name": "锶", "formula": "Sr", "form": "金属", "color": "银白色", "hex": "#C6C3B8", "source": "CRC Handbook", "conditions": "新切面", "verifiedAt": "2026-12-03" },
+  { "sym": "Ba", "hyb": "sp", "name": "钡", "formula": "Ba", "form": "金属", "color": "银白色", "hex": "#C9C6BC", "source": "CRC Handbook", "conditions": "新切面", "verifiedAt": "2026-12-03" },
+  { "sym": "Ba", "hyb": "sp2", "name": "硫酸钡", "formula": "BaSO₄", "form": "固体", "color": "白色", "hex": "#FFFFFF", "source": "CRC Handbook", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+
+  { "sym": "Br", "hyb": "sp3d", "name": "溴", "formula": "Br₂", "form": "液体", "color": "红棕色", "hex": "#7B2A1B", "source": "CRC Handbook", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+  { "sym": "I", "hyb": "sp3", "name": "碘", "formula": "I₂", "form": "晶体", "color": "紫黑色", "hex": "#3A2340", "source": "CRC Handbook", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+  { "sym": "I", "hyb": "sp3d", "name": "碘蒸气", "formula": "I₂", "form": "蒸气", "color": "紫色", "hex": "#6B4A8A", "source": "CRC Handbook", "conditions": "加热升华", "verifiedAt": "2026-12-03" },
+
+  { "sym": "Sc", "hyb": "sp3d2", "name": "氧化钪", "formula": "Sc₂O₃", "form": "固体", "color": "白色", "hex": "#FFFFFF", "source": "CRC Handbook", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+  { "sym": "Ti", "hyb": "sp3d2", "name": "二氧化钛", "formula": "TiO₂", "form": "固体", "color": "白色", "hex": "#FFFFFF", "source": "CRC Handbook", "conditions": "金红石型", "verifiedAt": "2026-12-03" },
+  { "sym": "V", "hyb": "sp3d2", "name": "五氧化二钒", "formula": "V₂O₅", "form": "固体", "color": "橙黄色", "hex": "#DE8A1C", "source": "CRC Handbook", "conditions": "粉末", "verifiedAt": "2026-12-03" },
+  { "sym": "Cr", "hyb": "sp3d2", "name": "重铬酸钾", "formula": "K₂Cr₂O₇", "form": "晶体", "color": "橙红色", "hex": "#D9541E", "source": "CRC Handbook", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+  { "sym": "Cr", "hyb": "sp3d2", "name": "三氧化二铬", "formula": "Cr₂O₃", "form": "固体", "color": "绿色", "hex": "#3C5B3F", "source": "CRC Handbook", "conditions": "粉末", "verifiedAt": "2026-12-03" },
+  { "sym": "Mn", "hyb": "sp3d2", "name": "高锰酸钾", "formula": "KMnO₄", "form": "晶体", "color": "深紫色", "hex": "#4A1050", "source": "CRC Handbook", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+  { "sym": "Mn", "hyb": "sp3d2", "name": "二氧化锰", "formula": "MnO₂", "form": "固体", "color": "黑色", "hex": "#232323", "source": "CRC Handbook", "conditions": "粉末", "verifiedAt": "2026-12-03" },
+  { "sym": "Fe", "hyb": "sp3d2", "name": "三氧化二铁", "formula": "Fe₂O₃", "form": "固体", "color": "红棕色", "hex": "#8A3527", "source": "CRC Handbook", "conditions": "粉末", "verifiedAt": "2026-12-03" },
+  { "sym": "Fe", "hyb": "sp3d2", "name": "七水硫酸亚铁", "formula": "FeSO₄·7H₂O", "form": "晶体", "color": "浅绿色", "hex": "#9CC3A4", "source": "CRC Handbook", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+  { "sym": "Fe", "hyb": "sp3d2", "name": "普鲁士蓝", "formula": "Fe₄[Fe(CN)₆]₃", "form": "固体", "color": "深蓝色", "hex": "#1F3A6E", "source": "Wikipedia", "conditions": "沉淀", "verifiedAt": "2026-12-03" },
+  { "sym": "Co", "hyb": "sp3d2", "name": "六水氯化钴", "formula": "CoCl₂·6H₂O", "form": "晶体", "color": "粉红色", "hex": "#C2637A", "source": "CRC Handbook", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+  { "sym": "Ni", "hyb": "sp3d2", "name": "七水硫酸镍", "formula": "NiSO₄·7H₂O", "form": "晶体", "color": "蓝绿色", "hex": "#3F9C7E", "source": "CRC Handbook", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+  { "sym": "Cu", "hyb": "sp3d2", "name": "五水硫酸铜", "formula": "CuSO₄·5H₂O", "form": "晶体", "color": "蓝色", "hex": "#2E6BA8", "source": "CRC Handbook", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+  { "sym": "Cu", "hyb": "sp3d2", "name": "铜", "formula": "Cu", "form": "金属", "color": "紫红色", "hex": "#B06A3B", "source": "CRC Handbook", "conditions": "抛光面", "verifiedAt": "2026-12-03" },
+  { "sym": "Zn", "hyb": "sp3d2", "name": "氧化锌", "formula": "ZnO", "form": "固体", "color": "白色", "hex": "#FFFFFF", "source": "CRC Handbook", "conditions": "常温常压", "verifiedAt": "2026-12-03" },
+  { "sym": "Ag", "hyb": "sp3d2", "name": "氯化银", "formula": "AgCl", "form": "固体", "color": "白色", "hex": "#FFFFFF", "source": "CRC Handbook", "conditions": "沉淀", "verifiedAt": "2026-12-03" },
+  { "sym": "Ag", "hyb": "sp3d2", "name": "溴化银", "formula": "AgBr", "form": "固体", "color": "淡黄色", "hex": "#EDE5BC", "source": "CRC Handbook", "conditions": "沉淀", "verifiedAt": "2026-12-03" },
+  { "sym": "W", "hyb": "sp3d2", "name": "三氧化钨", "formula": "WO₃", "form": "固体", "color": "黄色", "hex": "#E5C23A", "source": "CRC Handbook", "conditions": "粉末", "verifiedAt": "2026-12-03" },
+  { "sym": "Au", "hyb": "sp3d2", "name": "金", "formula": "Au", "form": "金属", "color": "金黄色", "hex": "#C9A227", "source": "CRC Handbook", "conditions": "抛光面", "verifiedAt": "2026-12-03" },
+  { "sym": "Hg", "hyb": "sp3d2", "name": "硫化汞", "formula": "HgS", "form": "晶体", "color": "朱红色", "hex": "#B32B1E", "source": "CRC Handbook", "conditions": "辰砂", "verifiedAt": "2026-12-03" },
+  { "sym": "Pb", "hyb": "sp3d2", "name": "碘化铅", "formula": "PbI₂", "form": "固体", "color": "亮黄色", "hex": "#E8C21C", "source": "CRC Handbook", "conditions": "沉淀", "verifiedAt": "2026-12-03" },
+
+  { "sym": "In", "hyb": "sp2", "name": "三氧化二铟", "formula": "In₂O₃", "form": "固体", "color": "淡黄色", "hex": "#E8D98B", "source": "CRC Handbook", "conditions": "粉末", "verifiedAt": "2026-12-03" },
+  { "sym": "Sn", "hyb": "sp3d2", "name": "二氧化锡", "formula": "SnO₂", "form": "固体", "color": "白色", "hex": "#FFFFFF", "source": "CRC Handbook", "conditions": "粉末", "verifiedAt": "2026-12-03" }
+]
